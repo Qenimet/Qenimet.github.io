@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mənim Saytım</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101827, #263b64);
+            color: white;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        header {
+            padding: 25px;
+            background: #111827;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        main {
+            padding: 100px 20px;
+        }
+
+        h2 {
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #cbd5e1;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 14px 28px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0284c7;
+            color: white;
+        }
+
+        footer {
+            padding: 20px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Website</h1>
+    </header>
+
+    <main>
+        <h2>Xoş gəlmisən!</h2>
+        <p>Bu mənim ilk HTML veb-saytımdır.</p>
+        <button onclick="alert('Salam! Saytıma xoş gəlmisən!')">
+            Klik et
+        </button>
+    </main>
+
+    <footer>
+        © 2026 My Website
+    </footer>
+
+</body>
+</html>
